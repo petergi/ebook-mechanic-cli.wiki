@@ -27,7 +27,7 @@ ebm-cli
 
 In-place repairs can control where the repaired file lands.
 
-- `--save-mode backup-original`: creates `*_original` backups and repairs the original filename.
+- `--save-mode backup-original`: creates `*_original` backups and repairs the original filename (default for in-place repairs).
 - `--save-mode rename-repaired`: writes `*_repaired` and keeps the original untouched.
 
 ## Notes
