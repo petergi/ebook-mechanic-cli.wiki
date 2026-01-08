@@ -10,3 +10,4 @@ Architecture Decision Records for ebook-mechanic-cli.
 - [ADR 0004: 95 percent test coverage requirement](ADR-0004-95-percent-test-coverage-requirement)
 - [ADR 0005: Concurrency model for batch processing](ADR-0005-concurrency-model-for-batch-processing)
 - [ADR 0006: Dual-mode architecture](ADR-0006-dual-mode-architecture)
+- [ADR 0007: Repair save modes and optional post-repair validation](ADR-0007-repair-save-modes-and-validation)
